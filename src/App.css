@@ -1,0 +1,241 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffe4ec, #ffc2d1, #f8a5c2);
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #b03060;
+}
+
+h2,
+h3,
+h4 {
+  color: #b03060;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+.pageContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.sectionTitle {
+  margin-bottom: 20px;
+}
+
+
+.loginPage p {
+  font-size: 18px;
+  color: #7a3b52;
+}
+
+.enterBtn {
+  background: #ff6b90;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.enterBtn:hover {
+  background: #ff1d8f;
+}
+
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.cartSummary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 12px 16px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(255, 105, 180, 0.12);
+}
+
+.cartBtn {
+  background: #ff6b90;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cartBtn:hover {
+  background: #ff1d8f;
+}
+
+.postsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.postCard {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.15);
+  transition: 0.3s ease;
+}
+
+.postCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(255, 105, 180, 0.22);
+}
+
+.postCard h2 {
+  margin-top: 0;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.postCard p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.btnGroup {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.mainBtn,
+.detailsBtn,
+.removeBtn,
+.backBtn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mainBtn {
+  background: #ff6b90;
+}
+
+.mainBtn:hover {
+  background: #ff1d8f;
+}
+
+.detailsBtn {
+  background: #ffb3c6;
+}
+
+.detailsBtn:hover {
+  background: #ff8fab;
+}
+
+.removeBtn {
+  background: #ff5c8a;
+}
+
+.removeBtn:hover {
+  background: #e63973;
+}
+
+.backBtn {
+  background: #c77d92;
+}
+
+.backBtn:hover {
+  background: #a95c74;
+}
+
+.detailsLink {
+  background: #ffb3c6;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.detailsLink:hover {
+  background: #ff8fab;
+}
+
+.backLink {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #ff4f87;
+  font-weight: 600;
+}
+
+.backLink:hover {
+  color: #d6336c;
+}
+
+.detailsWrapper {
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+.detailsCard {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 24px rgba(255, 105, 180, 0.18);
+}
+
+.detailsCard h2 {
+  margin-top: 0;
+  line-height: 1.5;
+}
+
+.detailsCard p {
+  line-height: 1.8;
+  color: #555;
+}
+
+.statusText {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 22px;
+  color: #b03060;
+}
+
+@media (max-width: 900px) {
+  .postsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .topBar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cartSummary {
+    justify-content: space-between;
+  }
+}
